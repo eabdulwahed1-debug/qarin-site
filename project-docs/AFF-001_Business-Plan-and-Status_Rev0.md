@@ -44,6 +44,7 @@ Owner decision: the site is now **Mom & Kids only** (speech/talking aids, focus 
 12. 2026-11-08: tip (focus) — «مؤقت بصري للأطفال» / "Visual timer for kids" at /tips/visual-timer-for-kids/ (+ /en/); 'Helpful reads' added to focus section.
 13. 2026-11-15: weekly tip (safety) — «كيف أحمي طفلي في البيت» / "How to childproof your home" at /tips/child-safety-at-home/ (+ /en/); 'Helpful reads' added to safety section.
 14. 2026-11-22: weekly tip (toys) — «ألعاب تعليمية لعمر سنتين» / "Educational toys for 2-year-olds" at /tips/toys-for-2-year-olds/ (+ /en/); 'Helpful reads' added to toys section. IndexNow: HTTP 200.
+15. 2026-11-29: weekly tip (mom) — «شنطة الولادة» / "Hospital bag checklist" at /tips/hospital-bag-checklist/ (+ /en/); 'Helpful reads' added to mom section. IndexNow: HTTP 200.
 Plus (removed 2026-10-31): 2 comparisons (air fryer single vs dual basket; robot vacuum LiDAR vs camera), 1 blog article (spotting fake reviews), Picks page, Deals calendar, Categories, Blog, client-side Search, home, guides index, 7 category pages, about, contact, disclosure, privacy, terms.
 
 ## 4. Next actions
