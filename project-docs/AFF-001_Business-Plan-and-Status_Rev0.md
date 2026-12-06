@@ -45,6 +45,7 @@ Owner decision: the site is now **Mom & Kids only** (speech/talking aids, focus 
 13. 2026-11-15: weekly tip (safety) — «كيف أحمي طفلي في البيت» / "How to childproof your home" at /tips/child-safety-at-home/ (+ /en/); 'Helpful reads' added to safety section.
 14. 2026-11-22: weekly tip (toys) — «ألعاب تعليمية لعمر سنتين» / "Educational toys for 2-year-olds" at /tips/toys-for-2-year-olds/ (+ /en/); 'Helpful reads' added to toys section. IndexNow: HTTP 200.
 15. 2026-11-29: weekly tip (mom) — «شنطة الولادة» / "Hospital bag checklist" at /tips/hospital-bag-checklist/ (+ /en/); 'Helpful reads' added to mom section. IndexNow: HTTP 200.
+16. 2026-12-06: weekly tip (speech) — «قصص لتنمية اللغة عند الأطفال» / "Books for language development" at /tips/books-for-language-development/ (+ /en/); added to speech section 'Helpful reads'. IndexNow: HTTP 200.
 Plus (removed 2026-10-31): 2 comparisons (air fryer single vs dual basket; robot vacuum LiDAR vs camera), 1 blog article (spotting fake reviews), Picks page, Deals calendar, Categories, Blog, client-side Search, home, guides index, 7 category pages, about, contact, disclosure, privacy, terms.
 
 ## 4. Next actions
