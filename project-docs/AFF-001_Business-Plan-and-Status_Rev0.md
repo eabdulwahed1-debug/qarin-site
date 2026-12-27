@@ -48,6 +48,7 @@ Owner decision: the site is now **Mom & Kids only** (speech/talking aids, focus 
 16. 2026-12-06: weekly tip (speech) — «قصص لتنمية اللغة عند الأطفال» / "Books for language development" at /tips/books-for-language-development/ (+ /en/); added to speech section 'Helpful reads'. IndexNow: HTTP 200.
 17. 2026-12-13: weekly tip (travel) — «كيف أشغل طفلي في الطائرة» / "How to keep kids busy on a plane" at /tips/keep-kids-busy-on-plane/ (+ /en/); added to travel section 'Helpful reads'. IndexNow: HTTP 200.
 18. 2026-12-20: weekly tip (focus) — «ألعاب تنمي التركيز عند الأطفال» / "Games that improve focus in kids" at /tips/focus-games-for-kids/ (+ /en/); added to focus section 'Helpful reads'. IndexNow: HTTP 200.
+19. 2026-12-27: weekly tip (safety) — «أفضل ميزان حرارة للأطفال» / "Best thermometer for kids" at /tips/thermometer-for-kids/ (+ /en/); added to safety section 'Helpful reads'. Generic Amazon search links only; guidance per AAP/Mayo Clinic. IndexNow: HTTP 200.
 Plus (removed 2026-10-31): 2 comparisons (air fryer single vs dual basket; robot vacuum LiDAR vs camera), 1 blog article (spotting fake reviews), Picks page, Deals calendar, Categories, Blog, client-side Search, home, guides index, 7 category pages, about, contact, disclosure, privacy, terms.
 
 ## 4. Next actions
