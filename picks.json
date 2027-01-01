@@ -1,5 +1,5 @@
 {
- "month": "ديسمبر 2026",
+ "month": "يناير 2027",
  "sections": {
   "speech": [
    {
@@ -51,21 +51,21 @@
   "focus": [
    {
     "store": "amazon",
+    "name_ar": "لوحة المكافآت والمهام المغناطيسية (84 مهمة)",
+    "name_en": "Magnetic Reward & Chore Chart (84 chores, 272 stars)",
+    "why_ar": "لوحة روتين يومي بنجوم مغناطيسية لتنظيم مهام الطفل وتشجيعه على إنجازها — بداية مناسبة لروتين العام الجديد.",
+    "why_en": "A daily-routine board with magnetic stars to organise a child's tasks and encourage follow-through — a good start for new-year routines.",
+    "url": "https://www.amazon.sa/dp/B0B2922H5L?tag=qarinsa-21",
+    "icon": "📋"
+   },
+   {
+    "store": "amazon",
     "name_ar": "مؤقت تايم تايمر هوم MOD – 60 دقيقة",
     "name_en": "Time Timer Home MOD — 60-minute visual timer",
     "why_ar": "مؤقت بصري صامت من العلامة الأصلية يُظهر الوقت المتبقي كقرص ملوّن؛ مفيد لروتين الواجبات ووقت الشاشة.",
     "why_en": "A silent visual timer from the original brand that shows remaining time as a coloured disc — handy for homework and screen-time routines.",
     "url": "https://www.amazon.sa/dp/B08K9GFDMP?tag=qarinsa-21",
     "icon": "⏳"
-   },
-   {
-    "store": "amazon",
-    "name_ar": "لوحة المكافآت والمهام المغناطيسية (84 مهمة)",
-    "name_en": "Magnetic Reward & Chore Chart (84 chores, 272 stars)",
-    "why_ar": "لوحة روتين يومي بنجوم مغناطيسية لتنظيم مهام الطفل وتشجيعه على إنجازها.",
-    "why_en": "A daily-routine board with magnetic stars to organise a child's tasks and encourage follow-through.",
-    "url": "https://www.amazon.sa/dp/B0B2922H5L?tag=qarinsa-21",
-    "icon": "📋"
    },
    {
     "store": "amazon",
@@ -100,8 +100,8 @@
     "store": "amazon",
     "name_ar": "عربة جي بي بوكيت+ أول سيتي المدمجة للسفر",
     "name_en": "gb Pockit+ All City Ultra-Compact Travel Stroller",
-    "why_ar": "عربة خفيفة جداً تُطوى بحجم صغير مع مظلة كاملة ومسند قابل للإمالة؛ مناسبة لرحلات الطيران في إجازة منتصف العام.",
-    "why_en": "An ultra-compact, lightweight stroller with a full canopy and reclining seat — made for flights during the mid-year school break.",
+    "why_ar": "عربة خفيفة جداً تُطوى بحجم صغير مع مظلة كاملة ومسند قابل للإمالة؛ مناسبة لرحلات الطيران ونزهات الشتاء.",
+    "why_en": "An ultra-compact, lightweight stroller with a full canopy and reclining seat — made for flights and winter outings.",
     "url": "https://www.amazon.sa/dp/B07RPCTVWP?tag=qarinsa-21",
     "icon": "🛒"
    },
@@ -116,8 +116,8 @@
    },
    {
     "store": "amazon",
-    "name_ar": "سماعات بيورو ساوند BT2200s بحد صوت آمن للأطفال",
-    "name_en": "Puro Sound Labs BT2200s Volume-Limited Kids' Headphones",
+    "name_ar": "سماعات بيورو ساوند BT2200 بحد صوت آمن للأطفال",
+    "name_en": "Puro Sound Labs BT2200 Volume-Limited Kids' Bluetooth Headphones",
     "why_ar": "سماعات بلوتوث للأطفال بخاصية تحديد مستوى الصوت، مفيدة للرحلات الطويلة.",
     "why_en": "Bluetooth kids' headphones with a volume limit — useful on long trips.",
     "url": "https://www.amazon.sa/dp/B08JG5JJD7?tag=qarinsa-21",
@@ -239,8 +239,8 @@
     "store": "amazon",
     "name_ar": "مجموعة المكعبات الخشبية ميليسا آند دوغ (100 قطعة)",
     "name_en": "Melissa & Doug 100-Piece Wood Blocks Set",
-    "why_ar": "مكعبات خشبية كلاسيكية بأشكال وألوان مختلفة للبناء الحر؛ لعبة تدوم سنوات وتناسب اللعب المشترك بين الإخوة في إجازة الشتاء.",
-    "why_en": "Classic wooden blocks in assorted shapes and colours for open-ended building — a long-lasting toy siblings can share over the winter break.",
+    "why_ar": "مكعبات خشبية كلاسيكية بأشكال وألوان مختلفة للبناء الحر؛ لعبة تدوم سنوات وتناسب اللعب المشترك بين الإخوة.",
+    "why_en": "Classic wooden blocks in assorted shapes and colours for open-ended building — a long-lasting toy siblings can share.",
     "url": "https://www.amazon.sa/dp/B000068CKY?tag=qarinsa-21",
     "icon": "🧱"
    }
